@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0e0d14">
+<meta name="color-scheme" content="dark">
+<title>ObsidianFeed · For you</title>
+<link rel="icon" href="/logo.svg">
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header><div class="bar">
+<a class="brand" href="#feed"><img src="/logo.svg" alt="">Obsidian<span>Feed</span></a>
+<nav id="nav" aria-label="Main navigation"></nav>
+<div class="right">
+<label class="search"><i data-icon="search"></i><input id="search" placeholder="Search posts" aria-label="Search posts" type="search"></label>
+<button id="profile" class="avatar user" aria-label="Local profile" title="Local profile">YK</button>
+</div>
+</div></header>
+<main>
+<div class="heading">
+<div class="tabs" id="tabs"></div>
+<div class="tools">
+<button id="shuffle" title="Shuffle recommendations"><i data-icon="refresh-cw"></i><span>Refresh</span></button>
+<button id="tune" class="outline"><i data-icon="sliders-horizontal"></i>Tune feed</button>
+</div>
+</div>
+<div id="filters"></div>
+<div class="layout">
+<section id="posts" aria-label="Recommended posts"><div class="empty">Loading posts…</div></section>
+<aside>
+<section class="panel engine">
+<div id="wave" aria-hidden="true"></div>
+<div class="row title"><span class="tile"><i data-icon="sparkles"></i></span><h2>Your algorithm</h2></div>
+<div id="mode"></div>
+<div class="slider-title"><label for="discovery">Discovery</label><strong id="percent"></strong></div>
+<input id="discovery" type="range" min="0" max="100" step="5">
+<div class="scale"><span>Familiar</span><span>New topics</span></div>
+<button id="insights"><span class="dot"></span><span id="signals"></span><i data-icon="chevron-right"></i></button>
+</section>
+<section class="panel next">
+<div class="row"><h2 id="queueTitle">Up next</h2><button class="subtle" id="see">See all<i data-icon="arrow-right"></i></button></div>
+<div id="queue"></div>
+</section>
+<div class="footer"><i data-icon="cloud-off"></i>Local only <span>·</span> <button id="about">How it works</button></div>
+</aside>
+</div>
+</main>
+<dialog id="dialog"><button id="close" aria-label="Close"><i data-icon="x"></i></button><div id="content"></div></dialog>
+<div id="toast" role="status" hidden></div>
+</body>
+</html>
